@@ -8,19 +8,119 @@
 </head>
 
 <body>
-
+<!-- Topnavigation (Mobile First: Logo, sidetitel og burger-ikon) -->
 <header>
     <nav class="navbar" aria-label="Hovednavigation">
+        <!-- Logo til venstre -->
         <a href="index.html" class="logo" aria-label="Gå til forside">
             <img src="img/LOGO.svg" alt="NP logo">
         </a>
-        <ul class="nav-links">
-            <li><a href="projekter.html">Cases/Projekter</a></li>
-            <li><a href="projekter.html">Om mig/Kompetencer</a></li>
-            <li><a href="projekter.html">Kontakt</a></li>
+        <!-- Aktuel sidetitel i midten på mobil -->
+        <span class="current-page-title">Forside</span>
+        <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
+        <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
+        <button class="burger-btn" id="burgerBtn" aria-label="Åbn menu" aria-expanded="false">
+            <svg width="36" height="32" viewBox="0 0 36 32" fill="none" xmlns="http://w3.org" aria-hidden="true">
+                <!-- Venstre kantet parentes -->
+                <path d="M8 4H3V28H8" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="square"/>
+                <!-- Tre linjer i midten -->
+                <line x1="11" y1="10" x2="25" y2="10" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="11" y1="16" x2="25" y2="16" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="11" y1="22" x2="25" y2="22" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Højre kantet parentes -->
+                <path d="M28 4H33V28H28" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="square"/>
+            </svg>
+        </button>
+
+        <!-- Navigationslinks (skjult på mobil indtil klik, synlig på desktop) -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="projekter.html">Cases / Projekter</a></li>
+            <li><a href="om-mig.html">Om mig / Kompetencer</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
     </nav>
 </header>
+<main>
+<!-- 1. Hero-sektion (Mobile First rækkefølge: foto -> overskrift -> slogan -> tekst -> knap) -->
+<section class="hero">
+    <div class="hero-visual">
+        <div class="ellipse ellipse-primary" aria-hidden="true"></div>
+        <div class="ellipse ellipse-accent" aria-hidden="true"></div>
+        <img src="img/Portræt%20af%20Nadiia%20Prokopenko.png"
+             alt="Portræt af Nadiia Prokopenko, multimediedesigner" class="hero-photo">
+    </div>
 
+    <!-- Højre kolonne: Overskrift, slogan og præsentationstekst -->
+    <div class="hero-content">
+        <h1>
+            Nadiia Prokopenko
+            <span class="subtitle">Multimediedesigner</span>
+        </h1>
+        <!-- Slogan direkte under overskriften -->
+        <p class="hero-slogan">“Design med sans for struktur”</p>
+        <!-- Brødtekst med fokus på kompetencer og praktik -->
+        <p class="hero-description">
+            Jeg designer og koder brugervenlige digitale løsninger med fokus på struktur, visuel ro og stærke brugerrejser. Som multimediedesignstuderende kombinerer jeg UX-research og UI-design i Figma med semantisk HTML og CSS og søger nu en praktikplads inden for digitalt design og frontend.
+        </p>
+        <!-- Primær handlingsknap (CTA) -->
+        <a href="projekter.html" class="btn">Se projekter</a>
+    </div>
+</section>
+
+    <!-- 2. Udvalgte projekter (Tre projektkort under hinanden på mobil) -->
+    <section class="projekt-section" aria-label="udvalgte projekter">
+        <div class="projekts-container">
+
+            <!-- Projektkort 1 -->
+            <article class="project-card">
+                <h2>Redesign af DMJU’s website</h2>
+
+                <!-- Tre tags/badges for kompetencer og værktøjer -->
+                <ul class="projekt-tags" aria-label="Anvendte kompetence">
+                    <li>UX Research</li>
+                    <li>Figma</li>
+                    <li>HTML5/CSS3</li>
+                </ul>
+
+                <img src="img/Projektvisual.png" alt="Forhåndsvisning af Case 1" class="project-img">
+                <p class="project-desk">Brugercentreret redesign med UX-research, klar informationsarkitektur og responsivt web. Fra interviews og wireframes i Figma til kode i HTML, CSS og Bootstrap.</p>
+                <a href="case-1.html" class="btn">Se mere</a>
+            </article>
+
+            <!-- Projektkort 2 -->
+            <article class="project-card">
+                <h2>VÆRK Café & Bar</h2>
+
+                <ul class="project-tags" aria-label="Anvendte kompetencer">
+                    <li>Visuel identitet</li>
+                    <li>Figma</li>
+                    <li>HTML5/CSS</li>
+                </ul>
+
+                <img src="img/Projektvisual2.png" alt="Forhåndsvisning af Case 2" class="project-img">
+                <p class="project-desc">Visuel identitet og responsivt website med fokus på stemning, typografi og navigation. Fra moodboard og wireframes i Figma til semantisk HTML5 og CSS3.</p>
+                <a href="case-2.html" class="btn">Se mere</a>
+            </article>
+
+            <!-- Projektkort 3 -->
+            <article class="project-card">
+                <h2>Konceptuel filmteaser:
+                    “Den sidste farve”</h2>
+
+                <ul class="project-tags" aria-label="Anvendte kompetencer">
+                    <li>Premiere Pro</li>
+                    <li>Audition</li>
+                    <li>After Effects</li>
+                </ul>
+
+                <img src="img/Filmstill.png" alt="Forhåndsvisning af Case 3" class="project-img">
+
+                <p class="project-desc">Visuel storytelling og stemning gennem klip, selektiv farvegraduering og motion graphics i Premiere Pro og After Effects samt flerlagslyddesign i Audition.</p>
+                <a href="case-3.html" class="btn">Se mere</a>
+            </article>
+
+        </div>
+    </section>
+</main>
 </body>
 </html>

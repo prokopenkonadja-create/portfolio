@@ -1,2 +1,332 @@
 
-!
+/* 1. VARIABLER & GRUNDLÆGGENDE RESET (60-30-10)*/
+:root {
+    --bg-primary: #F5F8FA;      /* 60% - Primær baggrundsfarve */
+    --text-secondary: #0B4A6F;  /* 30% - Sekundær mørkeblå (tekst, ikoner, footer) */
+    --accent-color: #FF6B5A;    /* 10% - Accent koralfarve (knapper, detaljer) */
+    --white: #FFFFFF;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-secondary);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/*2. HEADER & NAVIGATION (Mobile First)*/
+header {
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid rgba(11, 74, 111, 0.15);
+    padding: 1rem 5%;
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Placerer logo til venstre, titel i midten, burger til højre */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo img {
+    height: 36px;
+    width: auto;
+}
+
+/* Sidetitel i midten på mobil (f.eks. "Forside") */
+.current-page-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+}
+
+/* Burger-knap styling */
+.burger-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0.2rem;
+}
+
+/* Mobilmenu-liste (skjult som standard på mobil) */
+.nav-links {
+    display: none;
+    flex-direction: column;
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--bg-primary);
+    border-bottom: 2px solid var(--text-secondary);
+    padding: 1rem 5%;
+    gap: 1rem;
+    z-index: 100;
+}
+
+/* Viser menuen når brugeren klikker på burger-ikonet */
+.nav-links.show {
+    display: flex;
+}
+
+.nav-links a {
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.4rem 0;
+    display: block;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent-color);
+}
+
+/*3. HERO-SEKTION (Mobile First)*/
+main {
+    flex: 1;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column; /* Billede øverst, tekst nederst på mobil */
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3.5rem;
+}
+
+/* Container til portræt og ellipser */
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 300px;
+}
+
+.hero-photo {
+    position: relative;
+    z-index: 2;
+    width: 85%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.ellipse {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.ellipse-primary {
+    width: 85%;
+    height: 85%;
+    background-color: var(--text-secondary); /* #0B4A6F */
+    top: -8px;
+    left: 0;
+}
+
+.ellipse-accent {
+    width: 75%;
+    height: 75%;
+    background-color: var(--accent-color); /* #FF6B5A */
+    bottom: -8px;
+    right: 0;
+}
+
+/* Hero tekstindhold */
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.hero-content h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 0.6rem;
+}
+
+.hero-content .subtitle {
+    display: block;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--accent-color);
+    margin-top: 0.2rem;
+}
+
+.hero-slogan {
+    font-size: 1.1rem;
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 1rem;
+    border-left: 3px solid var(--accent-color);
+    padding-left: 0.75rem;
+}
+
+.hero-description {
+    margin-bottom: 1.5rem;
+    max-width: 60ch;
+}
+
+/* Primær knap ("Se projekter") */
+.btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--text-secondary); /* Sikrer høj WCAG-kontrast */
+    font-weight: 700;
+    padding: 0.8rem 1.8rem;
+    border-radius: 6px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}
+
+/* 4. PROJEKTKORT (En under en på mobil)*/
+
+.projects-section {
+    margin-bottom: 3rem;
+}
+
+.projects-container {
+    display: flex;
+    flex-direction: column; /* Tre kort under hinanden på mobil */
+    gap: 2rem;
+}
+
+.project-card {
+    background-color: var(--white);
+    border: 1px solid rgba(11, 74, 111, 0.15);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+}
+
+.card-content h2 {
+    font-size: 1.35rem;
+}
+
+/* 5. FOOTER (Ikoner + tekst) */
+footer {
+    background-color: var(--text-secondary); /* #0B4A6F */
+    color: var(--bg-primary); /* #F5F8FA */
+    padding: 2rem 5%;
+    margin-top: auto;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column; /* Stabler links på smal mobil */
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.footer-link {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+    color: var(--accent-color);
+}
+
+/* 6. MEDIA QUERIES (Tablet & Desktop - min-width) */
+@media (min-width: 768px) {
+    /* Skjul mobil-sidetitel og burger-knap på desktop */
+    .current-page-title,
+    .burger-btn {
+        display: none;
+    }
+
+    /* Vis navigationsmenuen vandret på desktop */
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        width: auto;
+        border-bottom: none;
+        padding: 0;
+        gap: 2rem;
+    }
+
+    /* Hero-sektion side om side */
+    .hero {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 4rem;
+        padding: 3rem 0;
+    }
+
+    .hero-visual {
+        flex: 1;
+        max-width: 420px;
+    }
+
+    .hero-content {
+        flex: 1;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+    /* Tre projektkort side om side på desktop */
+    .projects-container {
+        flex-direction: row;
+    }
+
+    .project-card {
+        flex: 1;
+    }
+
+    /* Footer-links på række */
+    .footer-content {
+        flex-direction: row;
+        justify-content: center;
+        gap: 3rem;
+    }
+}
