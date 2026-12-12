@@ -78,13 +78,12 @@ h1, .hero-content h1 {
     opacity: 0.92;
 }
 
-/* =========================================
-   3. HEADER & NAVIGATION (Mobile First med gradient)
-   ========================================= */
+/* 3. HEADER & NAVIGATION (Mobile First med 25% transparent gradient) */
 header {
-    /* Lineær gradient fra Figma (0% #0B4A6F, 57% #1171A9, 100% #158ED5) */
-    background: linear-gradient(90deg, #0B4A6F 0%, #1171A9 57%, #158ED5 100%);
-    color: var(--bg-primary); /* Lys tekst (#F5F8FA) for høj kontrast på den mørke gradient */
+    /* Lineær gradient med 25% gennemsigtighed (rgba), så tekst og logo forbliver 100% tydelige */
+    background: linear-gradient(90deg, rgba(11, 74, 111, 0.25) 0%, rgba(17, 113, 169, 0.25) 56.94%, rgba(21, 142, 213, 0.25) 100%);
+    box-shadow: 0 8px 12px 0 #4A657A;
+    color: var(--text-secondary); /* Mørkeblå tekst (#0B4A6F) giver høj kontrast på den lyse gradient */
     padding: 1rem 5%;
     position: relative;
 }
@@ -109,7 +108,7 @@ header {
     font-style: normal;
     font-weight: 600;
     line-height: normal;
-    color: var(--bg-primary); /* Lys tekst på gradienten */
+    color: var(--text-secondary); /* Mørkeblå (#0B4A6F) */
 }
 
 /* Burger-knap styling */
@@ -131,65 +130,7 @@ header {
     top: 100%;
     left: 0;
     width: 100%;
-    background: linear-gradient(90deg, #0B4A6F 0%, #1171A9 57%, #158ED5 100%);
-    border-top: 1px solid rgba(245, 248, 250, 0.2);
-    padding: 1rem 5%;
-    gap: 1rem;
-    z-index: 100;
-}
-
-/* Viser menuen når brugeren klikker på burger-ikonet */
-.nav-links.show {
-    display: flex;
-}
-
-.nav-links a {
-    font-family: var(--font-body);
-    font-size: 16px;
-    font-weight: 600;
-    line-height: normal;
-    color: var(--bg-primary); /* Lys tekst på gradienten */
-    padding: 0.4rem 0;
-    display: block;
-    transition: color 0.2s ease;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: var(--accent-color); /* Koralfarve (#FF6B5A) ved hover og aktiv side */
-}
-
-
-/* Sidetitel i midten på mobil (f.eks. "Forside") */
-.current-page-title {
-    font-family: var(--font-body);
-    font-size: 16px;
-    font-style: normal;
-    font-weight: 600;
-    line-height: normal;
-    color: var(--text-secondary);
-}
-
-/* Burger-knap styling */
-.burger-btn {
-    background: none;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    padding: 0.2rem;
-}
-
-/* Mobilmenu-liste (skjult som standard på mobil) */
-.nav-links {
-    display: none;
-    flex-direction: column;
-    list-style: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    background-color: var(--bg-primary);
+    background-color: var(--bg-primary); /* Solid lys baggrund når menuen åbnes, så links er lette at læse */
     border-bottom: 2px solid var(--text-secondary);
     padding: 1rem 5%;
     gap: 1rem;
@@ -206,14 +147,17 @@ header {
     font-size: 16px;
     font-weight: 600;
     line-height: normal;
+    color: var(--text-secondary); /* Mørkeblå (#0B4A6F) */
     padding: 0.4rem 0;
     display: block;
+    transition: color 0.2s ease;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: var(--accent-color);
+    color: var(--accent-color); /* Koralfarve (#FF6B5A) ved hover og aktiv side */
 }
+
 
 /* 4. HERO-SEKTION (Mobile First) */
 main {

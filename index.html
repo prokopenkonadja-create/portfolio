@@ -25,30 +25,20 @@
         <!-- Aktuel sidetitel i midten på mobil -->
         <span class="current-page-title">Forside</span>
 
-        <!-- Burger-menu ikon med kontrastoptimeret lys gradient (WCAG AA godkendt på #158ED5) -->
+        <!-- Burger-menu ikon i mørkeblå (#0B4A6F) for høj kontrast på den lyse header-gradient -->
         <button class="burger-btn" id="burgerBtn" aria-label="Åbn menu" aria-expanded="false">
             <svg width="36" height="32" viewBox="0 0 36 32" fill="none" xmlns="http://w3.org" aria-hidden="true">
-                <!-- Definition af lys gradient for høj kontrast mod headerens baggrund -->
-                <defs>
-                    <linearGradient id="burgerGradient" x1="0" y1="0" x2="36" y2="32" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#F5F8FA" stop-opacity="1"/>
-                        <stop offset="50%" stop-color="#E3EDF5" stop-opacity="0.95"/>
-                        <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
-                    </linearGradient>
-                </defs>
-
                 <!-- Venstre kantet parentes -->
-                <path d="M8 4H3V28H8" stroke="url(#burgerGradient)" stroke-width="2.5" stroke-linecap="square"/>
-
+                <path d="M8 4H3V28H8" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="square"/>
                 <!-- Tre linjer i midten -->
-                <line x1="11" y1="10" x2="25" y2="10" stroke="url(#burgerGradient)" stroke-width="2.5" stroke-linecap="round"/>
-                <line x1="11" y1="16" x2="25" y2="16" stroke="url(#burgerGradient)" stroke-width="2.5" stroke-linecap="round"/>
-                <line x1="11" y1="22" x2="25" y2="22" stroke="url(#burgerGradient)" stroke-width="2.5" stroke-linecap="round"/>
-
+                <line x1="11" y1="10" x2="25" y2="10" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="11" y1="16" x2="25" y2="16" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="11" y1="22" x2="25" y2="22" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="round"/>
                 <!-- Højre kantet parentes -->
-                <path d="M28 4H33V28H28" stroke="url(#burgerGradient)" stroke-width="2.5" stroke-linecap="square"/>
+                <path d="M28 4H33V28H28" stroke="#0B4A6F" stroke-width="2.5" stroke-linecap="square"/>
             </svg>
         </button>
+
 
         <!-- Navigationslinks (skjult på mobil indtil klik, synlig på desktop) -->
         <ul class="nav-links" id="navLinks">
