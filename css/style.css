@@ -80,12 +80,25 @@ h1, .hero-content h1 {
 
 /* 3. HEADER & NAVIGATION (Mobile First med 25% transparent gradient) */
 header {
-    /* Lineær gradient med 25% gennemsigtighed (rgba), så tekst og logo forbliver 100% tydelige */
+    /* Lineær gradient med 25% gennemsigtighed */
     background: linear-gradient(90deg, rgba(11, 74, 111, 0.25) 0%, rgba(17, 113, 169, 0.25) 56.94%, rgba(21, 142, 213, 0.25) 100%);
+
+    /* Glass-effekt (Frost 20 i Figma svarer til backdrop-filter blur) */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px); /* Understøttelse til Safari på iPhone/Mac */
+
+    /* Simulerer lysrefleksionen (Light -45 grader, 50%) på kanten af glasset */
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+
+    /* Præcis Drop Shadow fra Figma (X=0, Y=8, Blur=12, Spread=0, #4A657A) */
     box-shadow: 0 8px 12px 0 #4A657A;
-    color: var(--text-secondary); /* Mørkeblå tekst (#0B4A6F) giver høj kontrast på den lyse gradient */
+
+    color: var(--text-secondary); /* #0B4A6F for høj WCAG-kontrast */
     padding: 1rem 5%;
-    position: relative;
+    position: sticky; /* Gør at glass-effekten ses, når indholdet scroller ind under headeren */
+    top: 0;
+    z-index: 1000;
 }
 
 .navbar {
