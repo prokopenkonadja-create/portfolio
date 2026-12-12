@@ -189,45 +189,74 @@ main {
     margin-bottom: 3.5rem;
 }
 
-/* Container til portræt og ellipser */
+/* Container til portræt og baggrundsfigurer (Mobile First) */
 .hero-visual {
     position: relative;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-end;
     width: 100%;
-    max-width: 300px;
-}
+    max-width: 342px;
+    height: 250px;
 
-.hero-photo {
-    position: relative;
-    z-index: 2;
-    width: 85%;
-    border-radius: 50%;
-    object-fit: cover;
-}
+/* Selve portrætfotoet */
+    .hero-photo {
+        position: relative;
+        z-index: 3;
+        width: 159px;
+        height: 239px;
+        border-radius: 0;
+        object-fit: contain;
+    }
 
-.ellipse {
-    position: absolute;
-    border-radius: 50%;
-    z-index: 1;
-}
+/* Mørkeblå åben cirkelbue */
+    .ellipse-ring {
+        position: absolute;
+        z-index: 2;
+        width: 208px;
+        height: 208px;
+        bottom: 10px;
+        left: 47%;
+        transform: translateX(-50%);
+    }
+/* Bred halvgennemsigtig oval helt i baggrunden */
+    .ellipse-oval {
+        position: absolute;
+        z-index: 1; /* Ligger helt bagerst */
+        width: 342px;
+        max-width: 100%;
+        height: 150px;
+        border-radius: 342px;
+        background: rgba(74, 101, 122, 0.07);
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+    }
 
-.ellipse-primary {
-    width: 85%;
-    height: 85%;
-    background-color: var(--text-secondary); /* #0B4A6F */
-    top: -8px;
-    left: 0;
-}
+    /* Tilpasning af lagene på desktop (proportional opskalering) */
+    @media (min-width: 768px) {
+        .hero-visual {
+            flex: 1;
+            max-width: 440px;
+            height: 330px;
+        }
 
-.ellipse-accent {
-    width: 75%;
-    height: 75%;
-    background-color: var(--accent-color); /* #FF6B5A */
-    bottom: -8px;
-    right: 0;
-}
+        .hero-photo {
+            width: 215px;
+            height: 323px;
+        }
+
+        .ellipse-ring {
+            width: 280px;
+            height: 280px;
+            bottom: 14px;
+        }
+
+        .ellipse-oval {
+            width: 440px;
+            height: 195px;
+        }
+    }
 
 /* Hero tekstindhold */
 .hero-content {
