@@ -78,10 +78,13 @@ h1, .hero-content h1 {
     opacity: 0.92;
 }
 
-/* 3. HEADER & NAVIGATION (Mobile First) */
+/* =========================================
+   3. HEADER & NAVIGATION (Mobile First med gradient)
+   ========================================= */
 header {
-    background-color: var(--bg-primary);
-    border-bottom: 1px solid rgba(11, 74, 111, 0.15);
+    /* Lineær gradient fra Figma (0% #0B4A6F, 57% #1171A9, 100% #158ED5) */
+    background: linear-gradient(90deg, #0B4A6F 0%, #1171A9 57%, #158ED5 100%);
+    color: var(--bg-primary); /* Lys tekst (#F5F8FA) for høj kontrast på den mørke gradient */
     padding: 1rem 5%;
     position: relative;
 }
@@ -98,6 +101,64 @@ header {
     width: 56px;
     height: 56px;
 }
+
+/* Sidetitel i midten på mobil (f.eks. "Forside") */
+.current-page-title {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    color: var(--bg-primary); /* Lys tekst på gradienten */
+}
+
+/* Burger-knap styling */
+.burger-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0.2rem;
+}
+
+/* Mobilmenu-liste (skjult som standard på mobil) */
+.nav-links {
+    display: none;
+    flex-direction: column;
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #0B4A6F 0%, #1171A9 57%, #158ED5 100%);
+    border-top: 1px solid rgba(245, 248, 250, 0.2);
+    padding: 1rem 5%;
+    gap: 1rem;
+    z-index: 100;
+}
+
+/* Viser menuen når brugeren klikker på burger-ikonet */
+.nav-links.show {
+    display: flex;
+}
+
+.nav-links a {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: normal;
+    color: var(--bg-primary); /* Lys tekst på gradienten */
+    padding: 0.4rem 0;
+    display: block;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent-color); /* Koralfarve (#FF6B5A) ved hover og aktiv side */
+}
+
 
 /* Sidetitel i midten på mobil (f.eks. "Forside") */
 .current-page-title {
@@ -346,6 +407,8 @@ footer {
         border-bottom: none;
         padding: 0;
         gap: 2rem;
+        background: none;
+        border-top: none;
     }
 
     /* Hero-sektion side om side */
