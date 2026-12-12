@@ -24,9 +24,18 @@ body {
     min-height: 100vh;
 }
 
-h1, h2, h3, .logo, .current-page-title {
+h2, h3, .logo, .current-page-title {
     font-family: var(--font-heading);
     font-weight: 700;
+}
+h1, .hero-content h1 {
+        font-family: var(--font-heading); /* Plus Jakarta Sans */
+        font-weight: 700; /* Bold */
+        font-size: 28px;
+        line-height: 1.2; /* 120% */
+        color: var(--text-secondary, #0B4A6F);
+        margin-bottom: 0.6rem;
+    }
 }
 
 .hero-slogan {
@@ -297,6 +306,11 @@ footer {
     .current-page-title,
     .burger-btn {
         display: none;
+        h1, .hero-content h1 {
+            font-size: 44px;
+            line-height: 1.15; /* 115% */
+        }
+    }
     }
 
     /* Vis navigationsmenuen vandret på desktop */
