@@ -199,7 +199,8 @@ main {
     max-width: 342px;
     height: 250px;
 
-/* Selve portrætfotoet */
+    /* Selve portrætfotoet */
+
     .hero-photo {
         position: relative;
         z-index: 3;
@@ -209,7 +210,8 @@ main {
         object-fit: contain;
     }
 
-/* Mørkeblå åben cirkelbue */
+    /* Mørkeblå åben cirkelbue */
+
     .ellipse-ring {
         position: absolute;
         z-index: 2;
@@ -219,10 +221,10 @@ main {
         left: 47%;
         transform: translateX(-50%);
     }
-/* Bred halvgennemsigtig oval helt i baggrunden */
+
     .ellipse-oval {
         position: absolute;
-        z-index: 1; /* Ligger helt bagerst */
+        z-index: 1;
         width: 342px;
         max-width: 100%;
         height: 150px;
@@ -233,17 +235,178 @@ main {
         transform: translateX(-50%);
     }
 
-    /* Tilpasning af lagene på desktop (proportional opskalering) */
+    /* Hero tekstindhold */
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .hero-content .subtitle {
+        display: block;
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--accent-color);
+        margin-top: 0.2rem;
+    }
+
+    .hero-description {
+        margin-bottom: 1.5rem;
+        max-width: 60ch;
+    }
+
+    /* 5. PROJEKTKORT (Præcise Figma-værdier) */
+
+    .projects-section {
+        margin-bottom: 3rem;
+    }
+
+    .projects-container {
+        display: flex;
+        flex-direction: column; /* Tre kort under hinanden på mobil */
+        gap: 2rem;
+    }
+
+    .project-card {
+        display: flex;
+        padding: 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        align-self: stretch;
+        border-radius: 12px;
+        background: var(--text-secondary); /* Ocean #0B4A6F */
+        box-shadow: 0 4px 4px 0 rgba(15, 41, 61, 0.25);
+        color: var(--bg-primary); /* Lys tekst (#F5F8FA) */
+    }
+
+    .project-card h2 {
+        font-size: 1.35rem;
+        color: var(--bg-primary);
+    }
+
+    /* Tre tags/badges for kompetencer og værktøjer */
+
+    .project-tags {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .project-tags li {
+        background-color: rgba(245, 248, 250, 0.15);
+        color: var(--bg-primary);
+        border: 1px solid rgba(245, 248, 250, 0.4);
+        font-size: 0.85rem;
+        font-weight: 600;
+        padding: 4px 10px;
+        border-radius: 6px;
+    }
+
+    .project-img {
+        width: 100%;
+        border-radius: 8px;
+        object-fit: cover;
+    }
+
+    .project-desc {
+        color: var(--bg-primary);
+        margin-bottom: 0;
+    }
+
+    .project-card .btn {
+        margin-top: auto;
+    }
+
+    /* 6. FOOTER (Ikoner + tekst */
+
+    footer {
+        background-color: var(--text-secondary); /* #0B4A6F */
+        color: var(--bg-primary); /* #F5F8FA */
+        padding: 2rem 5%;
+        margin-top: auto;
+    }
+
+    .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column; /* Stabler links på smal mobil */
+        align-items: center;
+        gap: 1.2rem;
+    }
+
+    .footer-link {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        font-weight: 600;
+        transition: color 0.2s ease;
+    }
+
+    .footer-link:hover {
+        color: var(--accent-color);
+    }
+
+    /* 7. MEDIA QUERIES (Tablet & Desktop - min-width) */
     @media (min-width: 768px) {
+        /* Skjul mobil-sidetitel og burger-knap på desktop */
+        .current-page-title,
+        .burger-btn {
+            display: none;
+        }
+
+        /* H1 Desktop typografi fra Style Guide */
+        h1, .hero-content h1 {
+            font-size: 44px;
+            line-height: 1.15; /* 115% */
+        }
+
+        /* Vis navigationsmenuen vandret på desktop */
+        .nav-links {
+            display: flex;
+            flex-direction: row;
+            position: static;
+            width: auto;
+            border-bottom: none;
+            padding: 0;
+            gap: 2rem;
+            background: none;
+            border-top: none;
+        }
+
+        /* Giver ekstra luft under headeren på tablet og desktop, så fotoet ikke rammer den */
+        main {
+            padding-top: 5rem;
+        }
+
+        /* Hero-sektion side om side */
+        .hero {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 4rem;
+            padding-top: 2rem;
+            padding-bottom: 3rem;
+        }
+
+        /* Giver containeren nok højde til fotoet (323px), så hovedet ikke skubbes op */
         .hero-visual {
             flex: 1;
             max-width: 440px;
-            height: 330px;
+            height: 360px;
         }
 
         .hero-photo {
             width: 215px;
             height: 323px;
+        }
+
+        .hero-content {
+            flex: 1;
         }
 
         .ellipse-ring {
@@ -256,177 +419,22 @@ main {
             width: 440px;
             height: 195px;
         }
-    }
 
-/* Hero tekstindhold */
-.hero-content {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    width: 100%;
-}
+        /* Tre projektkort side om side på desktop */
+        .projects-container {
+            flex-direction: row;
+        }
 
-.hero-content .subtitle {
-    display: block;
-    font-size: 1.25rem;
-    font-weight: 600;
-    color: var(--accent-color);
-    margin-top: 0.2rem;
-}
+        .project-card {
+            flex: 1;
+        }
 
-.hero-description {
-    margin-bottom: 1.5rem;
-    max-width: 60ch;
-}
-
-/* 5. PROJEKTKORT (Præcise Figma-værdier) */
-.projects-section {
-    margin-bottom: 3rem;
-}
-
-.projects-container {
-    display: flex;
-    flex-direction: column; /* Tre kort under hinanden på mobil */
-    gap: 2rem;
-}
-
-.project-card {
-    display: flex;
-    padding: 16px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-    align-self: stretch;
-    border-radius: 12px;
-    background: var(--text-secondary); /* Ocean #0B4A6F */
-    box-shadow: 0 4px 4px 0 rgba(15, 41, 61, 0.25);
-    color: var(--bg-primary); /* Lys tekst (#F5F8FA) */
-}
-
-.project-card h2 {
-    font-size: 1.35rem;
-    color: var(--bg-primary);
-}
-
-/* Tre tags/badges for kompetencer og værktøjer */
-.project-tags {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.project-tags li {
-    background-color: rgba(245, 248, 250, 0.15);
-    color: var(--bg-primary);
-    border: 1px solid rgba(245, 248, 250, 0.4);
-    font-size: 0.85rem;
-    font-weight: 600;
-    padding: 4px 10px;
-    border-radius: 6px;
-}
-
-.project-img {
-    width: 100%;
-    border-radius: 8px;
-    object-fit: cover;
-}
-
-.project-desc {
-    color: var(--bg-primary);
-    margin-bottom: 0;
-}
-
-.project-card .btn {
-    margin-top: auto;
-}
-
-/* 6. FOOTER (Ikoner + tekst */
-footer {
-    background-color: var(--text-secondary); /* #0B4A6F */
-    color: var(--bg-primary); /* #F5F8FA */
-    padding: 2rem 5%;
-    margin-top: auto;
-}
-
-.footer-content {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column; /* Stabler links på smal mobil */
-    align-items: center;
-    gap: 1.2rem;
-}
-
-.footer-link {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    font-weight: 600;
-    transition: color 0.2s ease;
-}
-
-.footer-link:hover {
-    color: var(--accent-color);
-}
-
-/*7. MEDIA QUERIES (Tablet & Desktop - min-width)*/
-@media (min-width: 768px) {
-    /* Skjul mobil-sidetitel og burger-knap på desktop */
-    .current-page-title,
-    .burger-btn {
-        display: none;
-    }
-
-    /* H1 Desktop typografi fra Style Guide */
-    h1, .hero-content h1 {
-        font-size: 44px;
-        line-height: 1.15; /* 115% */
-    }
-
-    /* Vis navigationsmenuen vandret på desktop */
-    .nav-links {
-        display: flex;
-        flex-direction: row;
-        position: static;
-        width: auto;
-        border-bottom: none;
-        padding: 0;
-        gap: 2rem;
-        background: none;
-        border-top: none;
-    }
-
-    /* Hero-sektion side om side */
-    .hero {
-        flex-direction: row;
-        justify-content: space-between;
-        gap: 4rem;
-        padding: 3rem 0;
-    }
-
-    .hero-visual {
-        flex: 1;
-        max-width: 420px;
-    }
-
-    .hero-content {
-        flex: 1;
-    }
-
-    /* Tre projektkort side om side på desktop */
-    .projects-container {
-        flex-direction: row;
-    }
-
-    .project-card {
-        flex: 1;
-    }
-
-    /* Footer-links på række */
-    .footer-content {
-        flex-direction: row;
-        justify-content: center;
-        gap: 3rem;
+        /* Footer-links på række */
+        .footer-content {
+            flex-direction: row;
+            justify-content: center;
+            gap: 3rem;
+        }
     }
 }
+
