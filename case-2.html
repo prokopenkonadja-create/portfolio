@@ -1,18 +1,20 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="da">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nadiia Prokopenko | Multimediedesigner Portfolio</title>
-    <!-- Indlæsning af Google Fonts: Plus Jakarta Sans til overskrifter og Inter til brødtekst -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <title>Case 2 · VÆRK Cafe & Bar | Nadiia Prokopenko</title>
+    <!-- Typografier fra Figma: Plus Jakarta Sans og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="case-page">
 
+<!-- Topnavigation (Mobile First: Logo, sidetitel og burger-ikon) -->
 <header>
     <nav class="navbar" aria-label="Hovednavigation">
         <!-- Logo til venstre -->
@@ -20,7 +22,7 @@
             <img src="img/LOGO.svg" alt="NP logo">
         </a>
         <!-- Aktuel sidetitel i midten på mobil -->
-        <span class="current-page-title">Forside</span>
+        <span class="current-page-title">Cases/Projekter</span>
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <button class="burger-btn" id="burgerBtn" aria-label="Åbn menu" aria-expanded="false">
@@ -38,12 +40,80 @@
 
         <!-- Navigationslinks (skjult på mobil indtil klik, synlig på desktop) -->
         <ul class="nav-links" id="navLinks">
-            <li><a href="projekter.html">Cases / Projekter</a></li>
+            <li><a href="projekter.html" aria-current="page">Cases/Projekter</a></li>
             <li><a href="om-mig.html">Om mig / Kompetencer</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
     </nav>
 </header>
+
+<main class="case-layout">
+    <a class="case-back btn" href="projekter.html">← Tilbage til projekter</a>
+
+    <header class="case-intro">
+        <h1>Konceptuelt website for VÆRK Cafe &amp; Bar</h1>
+        <p>Udvikling af et konceptuelt og stemningsfuld website for VÆRK - et kreativt mødested, der forener hyggelig kaffebar med åbent kunstværksted, hvor lokale kunstnere kan arbejde og udstille deres værker.</p>
+        <ul class="case-tags" aria-label="Projektets kompetencer">
+            <li>Konceptudvikling</li>
+            <li>HTML5/CSS3</li>
+            <li>PhpStorm &amp; Codex</li>
+        </ul>
+    </header>
+
+    <section class="case-showcase" aria-label="Projektvisning på computer og mobil">
+        <p class="case-showcase-label">Projektvisning</p>
+        <figure class="case-laptop">
+            <div class="case-laptop-screen">
+                <img src="img/vaerk-case-desktop.png" alt="Konceptuelt website for VÆRK Cafe &amp; Bar vist på en computerskærm">
+            </div>
+            <div class="case-laptop-base"><span aria-hidden="true"></span></div>
+        </figure>
+        <figure class="case-phone">
+            <span class="case-phone-speaker" aria-hidden="true"></span>
+            <img src="img/vaerk-case-mobile.png" alt="Konceptuelt website for VÆRK Cafe &amp; Bar vist på en mobiltelefon">
+        </figure>
+    </section>
+    <div class="case-accent-line" aria-hidden="true"></div>
+
+    <section class="case-facts" aria-label="Projektfakta">
+        <article class="case-fact-card">
+            <h2>Rolle</h2>
+            <p>Individuelt projekt. Konceptudvikling, visuel retning, strukturering af indhold, prompt-engineering og kvalitetssikring af kode.</p>
+        </article>
+        <article class="case-fact-card">
+            <h2>Værktøjer</h2>
+            <p>PhpStorm (Codex AI), semantisk HTML5, CSS3 samt fokus på typografi, farvepalette og responsivt layout.</p>
+        </article>
+        <article class="case-fact-card">
+            <h2>Målgruppe</h2>
+            <p>Lokale beboere, studerende og kreative sjæle, der søger et uformelt fællesskab med god kaffe, kunst og ro til fordybelse.</p>
+        </article>
+    </section>
+
+    <section class="case-process" aria-labelledby="case-process-title">
+        <h2 id="case-process-title">Projektproces</h2>
+        <div class="case-process-grid">
+            <article class="case-process-card">
+                <h3><span>01</span>Problems &amp; Research</h3>
+                <p>Udfordringen var at forene to funktioner i en digital oplevelse: en indbydende kaffebar for venner og et inspirerende galleri/værksted for lokale kunstnere. Jeg definerede sidens informationsarkitektur, tone-of-voice og stemningsfulde æstetik, så begge universer fremstår tydeligt fra første øjekast.</p>
+            </article>
+            <article class="case-process-card">
+                <h3><span>02</span>AI-workflow &amp; Prompt-struktur</h3>
+                <p>Projektet fungerede samtidig som en målrettet øvelse i AI-assisteret webudvikling med Codex i PhpStorm. Jeg opbyggede præcise, strukturerede prompts trin for trin for at omsætte min visuelle idé til semantisk HTML5 og CSS3 med fokus på klar sektionering, typografisk hierarki og responsiv tilpasning.</p>
+            </article>
+            <article class="case-process-card">
+                <h3><span>03</span>Løsning &amp; Resultat</h3>
+                <p>Resultatet er et sammenhængende og responsivt konceptwebsite, der formidler VÆRK’s kreative atmosfære gennem en varm farvepalette, overskuelig menu og visuel præsentation af kunstværker. Processen gav mig stærk praktisk erfaring i at bruge AI som effektiv sparringspartner i frontend-udvikling uden at gå på kompromis med kodens struktur.</p>
+                <p class="case-live-link"><strong>Se den færdige løsning live her</strong></p>
+            </article>
+        </div>
+    </section>
+
+    <div class="case-next-wrap">
+        <a class="case-next btn" href="case-3.html">Næste projekt →</a>
+    </div>
+</main>
+
 <!-- Footer med ikoner og kontaktlinks -->
 <footer>
     <div class="footer-content">
@@ -53,7 +123,7 @@
                 <rect x="2" y="4" width="20" height="16" rx="2"/>
                 <path d="M22 6L12 13L2 6"/>
             </svg>
-            <span>E-mail</span>
+            <span>e-mail</span>
         </a>
         <!-- GitHub link med GitHub-ikon -->
         <a href="https://github.com" target="_blank" rel="noopener" class="footer-link">
