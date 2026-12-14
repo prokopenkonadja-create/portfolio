@@ -616,6 +616,7 @@ body.homepage .ellipse-ring {
     top: 5%;
     width: 60.8%;
     height: auto;
+    aspect-ratio: 1 / 1;
     transform: none;
 }
 
@@ -896,6 +897,7 @@ body.homepage a:focus-visible { outline: 3px solid var(--accent-color); outline-
         top: 4.96%;
         width: 60.9%;
         height: auto;
+        aspect-ratio: 410 / 426;
         transform: none;
     }
     body.homepage .hero-content {
