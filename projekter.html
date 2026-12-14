@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nadiia Prokopenko | Multimediedesigner Portfolio</title>
+    <title>Udvalgte projekter | Nadiia Prokopenko</title>
     <!-- Indlæsning af Google Fonts: Plus Jakarta Sans til overskrifter og Inter til brødtekst -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="projects-page">
 
 <!-- Topnavigation (Mobile First: Logo, sidetitel og burger-ikon) -->
 <header>
@@ -21,7 +21,7 @@
             <img src="img/LOGO.svg" alt="NP logo">
         </a>
         <!-- Aktuel sidetitel i midten på mobil -->
-        <span class="current-page-title">Forside</span>
+        <span class="current-page-title">Cases/Projekter</span>
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <button class="burger-btn" id="burgerBtn" aria-label="Åbn menu" aria-expanded="false">
@@ -39,12 +39,74 @@
 
         <!-- Navigationslinks (skjult på mobil indtil klik, synlig på desktop) -->
         <ul class="nav-links" id="navLinks">
-            <li><a href="projekter.html">Cases / Projekter</a></li>
+            <li><a href="projekter.html" aria-current="page">Cases / Projekter</a></li>
             <li><a href="om-mig.html">Om mig / Kompetencer</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
     </nav>
 </header>
+
+<main class="projects-overview">
+    <section class="projects-intro" aria-labelledby="projects-title">
+        <p class="portfolio-label"><span aria-hidden="true"></span>Portefølje</p>
+        <h1 id="projects-title">Udvalgte projekter</h1>
+        <p class="projects-lead">Tre projekter inden for webdesign, visuel identitet og film.</p>
+    </section>
+
+    <section class="projects-grid" aria-label="Udvalgte projekter">
+        <a class="project-card" href="case-1.html" aria-label="Læs om redesign af DMJU’s website">
+            <img class="project-card-image project-card-image-dmju" src="img/Projektvisual.png" alt="Redesign af DMJU’s website">
+            <span class="project-card-accent" aria-hidden="true"></span>
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2>Redesign af DMJU’s website</h2>
+                    <span class="project-number">01</span>
+                </div>
+                <p>Brugercentreret redesign med UX-research, klar informationsarkitektur og responsivt web. Fra interviews og wireframes i Figma til kode i HTML, CSS og Bootstrap.</p>
+                <ul class="project-tags" aria-label="Projektets emner">
+                    <li>UX Research</li>
+                    <li>Figma</li>
+                    <li>HTML5/CSS3</li>
+                </ul>
+            </div>
+        </a>
+
+        <a class="project-card" href="case-2.html" aria-label="Læs om VÆRK Café &amp; Bar">
+            <img class="project-card-image project-card-image-vaerk" src="img/Projektvisual2.png" alt="Visuel identitet for VÆRK Café &amp; Bar">
+            <span class="project-card-accent" aria-hidden="true"></span>
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2>VÆRK Café &amp; Bar</h2>
+                    <span class="project-number">02</span>
+                </div>
+                <p>Visuel identitet og responsivt website med fokus på stemning, typografi og navigation. Fra moodboard og wireframes i Figma til semantisk HTML5 og CSS3.</p>
+                <ul class="project-tags" aria-label="Projektets emner">
+                    <li>Visuel identitet</li>
+                    <li>Figma</li>
+                    <li>HTML5/CSS</li>
+                </ul>
+            </div>
+        </a>
+
+        <a class="project-card" href="case-3.html" aria-label="Læs om filmteaseren Den sidste farve">
+            <img class="project-card-image project-card-image-film" src="img/Filmstill.png" alt="Filmteaser: Den sidste farve">
+            <span class="project-card-accent" aria-hidden="true"></span>
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2>Konceptuel filmteaser: “Den sidste farve”</h2>
+                    <span class="project-number">03</span>
+                </div>
+                <p>Visuel storytelling og stemning gennem klip, selektiv farvegraduering og motion graphics i Premiere Pro og After Effects samt flerlagslyddesign i Audition.</p>
+                <ul class="project-tags" aria-label="Projektets emner">
+                    <li>Premiere Pro</li>
+                    <li>Audition</li>
+                    <li>After Effects</li>
+                </ul>
+            </div>
+        </a>
+    </section>
+</main>
+
 <!-- Footer med ikoner og kontaktlinks -->
 <footer>
     <div class="footer-content">
