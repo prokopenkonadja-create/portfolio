@@ -914,7 +914,8 @@ body.homepage .footer-link:last-child span { display: none; }
     body.homepage .project-card {
         flex: 1 1 0;
         width: auto;
-        height: 552px;
+        height: auto;
+        min-height: 552px;
         gap: 12px;
         padding: 20px;
     }
@@ -926,6 +927,7 @@ body.homepage .footer-link:last-child span { display: none; }
         height: 228px;
     }
     body.homepage .project-desc { flex: 1 1 auto; }
+    body.homepage .project-card .btn { margin-top: auto; }
     body.homepage footer {
         min-height: 69px;
         padding: 0 3.82%;
