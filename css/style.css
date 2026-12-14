@@ -1774,3 +1774,19 @@ body.case-page .footer-link:hover { color: var(--accent-color); }
     body.case-page .footer-link:last-child svg { width: 40px; height: 40px; }
 }
 
+
+/* Case 3: single film teaser still */
+body.case-page-three .case-showcase {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+body.case-page-three .case-laptop-screen {
+    aspect-ratio: 322 / 144;
+}
+
+@media (min-width: 768px) {
+    body.case-page-three .case-laptop {
+        left: calc(50% - 396px);
+    }
+}

@@ -1,18 +1,20 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="da">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nadiia Prokopenko | Multimediedesigner Portfolio</title>
-    <!-- Indlæsning af Google Fonts: Plus Jakarta Sans til overskrifter og Inter til brødtekst -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <title>Case 3 · Filmteaser | Nadiia Prokopenko</title>
+    <!-- Typografier fra Figma: Plus Jakarta Sans og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="case-page case-page-three">
 
+<!-- Topnavigation (Mobile First: Logo, sidetitel og burger-ikon) -->
 <header>
     <nav class="navbar" aria-label="Hovednavigation">
         <!-- Logo til venstre -->
@@ -20,7 +22,7 @@
             <img src="img/LOGO.svg" alt="NP logo">
         </a>
         <!-- Aktuel sidetitel i midten på mobil -->
-        <span class="current-page-title">Forside</span>
+        <span class="current-page-title">Cases/Projekter</span>
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <button class="burger-btn" id="burgerBtn" aria-label="Åbn menu" aria-expanded="false">
@@ -38,12 +40,74 @@
 
         <!-- Navigationslinks (skjult på mobil indtil klik, synlig på desktop) -->
         <ul class="nav-links" id="navLinks">
-            <li><a href="projekter.html">Cases / Projekter</a></li>
+            <li><a href="projekter.html" aria-current="page">Cases/Projekter</a></li>
             <li><a href="om-mig.html">Om mig / Kompetencer</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
     </nav>
 </header>
+
+<main class="case-layout">
+    <a class="case-back btn" href="projekter.html">← Tilbage til projekter</a>
+
+    <header class="case-intro">
+        <h1>Konceptuel filmteaser: “Den sidste farve”</h1>
+        <p>En dystopisk og stemningsfuld filmteaser om en verden, hvor farver er forbudt, og hvor et lille farvet element skaber spænding, konflikt og nysgerrighed hos seeren.</p>
+        <ul class="case-tags" aria-label="Projektets kompetencer">
+            <li>Premiere Pro</li>
+            <li>After Effects &amp; VFX</li>
+            <li>Lyddesign</li>
+        </ul>
+    </header>
+
+    <section class="case-showcase" aria-label="Stillbillede fra filmteaseren">
+        <p class="case-showcase-label">Projektvisning</p>
+        <figure class="case-laptop">
+            <div class="case-laptop-screen">
+                <img src="img/filmteaser-case3.png" alt="Stillbillede fra den dystopiske filmteaser med en farverig figur i et gråt miljø">
+            </div>
+            <div class="case-laptop-base"><span aria-hidden="true"></span></div>
+        </figure>
+    </section>
+    <div class="case-accent-line" aria-hidden="true"></div>
+
+    <section class="case-facts" aria-label="Projektfakta">
+        <article class="case-fact-card">
+            <h2>Rolle</h2>
+            <p>Gruppeprojekt. Rekvisitter, videoredigering og efterbehandling samt lyd og musik i fællesskab i gruppen. Udvælgelse af den bedste version; jeg stod ikke selv for kameraoptagelsen.</p>
+        </article>
+        <article class="case-fact-card">
+            <h2>Værktøjer</h2>
+            <p>Adobe Premiere Pro, After Effects (VFX og farve/titel), lyd- og effektarbejde samt visuel storyboard-planlægning.</p>
+        </article>
+        <article class="case-fact-card">
+            <h2>Målgruppe</h2>
+            <p>Unge mellem cirka 13 og 25 år, som interesserer sig for mystik, spænding og dystopiske fortællinger.</p>
+        </article>
+    </section>
+
+    <section class="case-process" aria-labelledby="case-process-title">
+        <h2 id="case-process-title">Projektproces</h2>
+        <div class="case-process-grid">
+            <article class="case-process-card">
+                <h3><span>01</span>Koncept &amp; Optagelse</h3>
+                <p>Vi opbyggede et dystopisk univers med tydelige regler, overvågning og en grå hverdag, hvor et farvet blikfang bryder normerne og skaber spænding. Først planlagde vi at finde klip fra stock, men da vi fandt det rette materiale, valgte vi at filme egne scener og bruge rekvisitter, så udtrykket passede præcist til idéen.</p>
+            </article>
+            <article class="case-process-card">
+                <h3><span>02</span>Efterbehandling &amp; Lyd</h3>
+                <p>Jeg arbejdede sammen med gruppen om videobehandling, farvekontrast, effekter og lyd/musik, så den grå stemning og det farvede element stod skarpt frem. Vi afprøvede løsninger undervejs og samlede de stærkeste greb i den endelige version.</p>
+            </article>
+            <article class="case-process-card">
+                <h3><span>03</span>Udvælgelse &amp; Resultat</h3>
+                <p>Til sidst udvalgte vi i fællesskab den bedste version af teaseren, hvor blikfang, konflikt og et ubesvaret spørgsmål skaber spænding mod slutningen. Det gav os en stærk fælles erfaring med kreativ tilpasning undervejs og postproduktion.</p>
+            </article>
+        </div>
+    </section>
+
+    <div class="case-next-wrap">
+        <a class="case-next btn" href="projekter.html">Se alle projekter →</a>
+    </div>
+</main>
 
 <!-- Footer med ikoner og kontaktlinks -->
 <footer>
@@ -54,7 +118,7 @@
                 <rect x="2" y="4" width="20" height="16" rx="2"/>
                 <path d="M22 6L12 13L2 6"/>
             </svg>
-            <span>E-mail</span>
+            <span>e-mail</span>
         </a>
         <!-- GitHub link med GitHub-ikon -->
         <a href="https://github.com" target="_blank" rel="noopener" class="footer-link">
@@ -84,6 +148,5 @@
         burgerBtn.setAttribute('aria-expanded', !isExpanded);
     });
 </script>
-
 </body>
 </html>
