@@ -1785,6 +1785,13 @@ body.case-page-three .case-laptop-screen {
     aspect-ratio: 322 / 144;
 }
 
+body.case-page-three .case-laptop-screen video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 @media (min-width: 768px) {
     body.case-page-three .case-laptop {
         left: calc(50% - 396px);
