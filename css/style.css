@@ -1464,7 +1464,11 @@ body.case-page-one .case-tags li {
 
 body.case-page-one .case-showcase {
     position: relative;
-    height: 242px;
+    display: grid;
+    min-height: 242px;
+    grid-template-columns: minmax(0, 218fr) minmax(0, 94fr);
+    align-items: start;
+    gap: 12px 10px;
     margin-top: 24px;
     padding: 14px;
     border-radius: 10px;
@@ -1472,7 +1476,8 @@ body.case-page-one .case-showcase {
 }
 
 body.case-page-one .case-showcase-label {
-    margin-bottom: 12px;
+    grid-column: 1 / -1;
+    margin: 0;
     color: var(--text-secondary);
     font-size: 13px;
     font-weight: 500;
@@ -1480,10 +1485,10 @@ body.case-page-one .case-showcase-label {
 }
 
 body.case-page-one .case-laptop,
-body.case-page-one .case-phone { margin: 0; }
+body.case-page-one .case-phone { margin: 0; min-width: 0; }
 
 body.case-page-one .case-laptop-screen {
-    width: 68%;
+    width: 100%;
     aspect-ratio: 218 / 97;
     overflow: hidden;
     border-radius: 8px;
@@ -1496,11 +1501,10 @@ body.case-page-one .case-laptop-base,
 body.case-page-one .case-phone-speaker { display: none; }
 
 body.case-page-one .case-phone {
-    position: absolute;
-    right: 14px;
-    top: 42px;
-    width: 94px;
-    height: 186px;
+    position: static;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 94 / 186;
     overflow: hidden;
     border-radius: 8px;
 }
@@ -1661,6 +1665,8 @@ body.case-page-one .footer-link:hover { color: var(--accent-color); }
     body.case-page-one .case-intro > p { width: 580px; line-height: 1.2; }
     body.case-page-one .case-tags li { padding: 8px 12px; border: 1px solid var(--surface-soft); border-radius: 8px; }
     body.case-page-one .case-showcase {
+        display: block;
+        min-height: 0;
         height: 510px;
         margin-top: 36px;
         padding: 0;
@@ -1715,6 +1721,7 @@ body.case-page-one .footer-link:hover { color: var(--accent-color); }
     }
     body.case-page-one .case-phone {
         display: block;
+        position: absolute;
         right: 4.75%;
         top: 56px;
         width: 199px;
