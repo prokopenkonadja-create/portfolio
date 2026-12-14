@@ -1,19 +1,20 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="da">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nadiia Prokopenko | Multimediedesigner Portfolio</title>
-    <!-- Indlæsning af Google Fonts: Plus Jakarta Sans til overskrifter og Inter til brødtekst -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <title>Om mig & kompetencer | Nadiia Prokopenko</title>
+    <!-- Typografier fra Figma: Plus Jakarta Sans og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="about-page">
 
+<!-- Topnavigation (Mobile First: Logo, sidetitel og burger-ikon) -->
 <header>
     <nav class="navbar" aria-label="Hovednavigation">
         <!-- Logo til venstre -->
@@ -21,7 +22,7 @@
             <img src="img/LOGO.svg" alt="NP logo">
         </a>
         <!-- Aktuel sidetitel i midten på mobil -->
-        <span class="current-page-title">Forside</span>
+        <span class="current-page-title">Om mig</span>
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <button class="burger-btn" id="burgerBtn" aria-label="Åbn menu" aria-expanded="false">
@@ -39,12 +40,86 @@
 
         <!-- Navigationslinks (skjult på mobil indtil klik, synlig på desktop) -->
         <ul class="nav-links" id="navLinks">
-            <li><a href="projekter.html">Cases / Projekter</a></li>
-            <li><a href="om-mig.html">Om mig / Kompetencer</a></li>
+            <li><a href="projekter.html">Cases/Projekter</a></li>
+            <li><a href="om-mig.html" aria-current="page">Om mig / Kompetencer</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
     </nav>
 </header>
+
+<main class="about-layout">
+    <section class="about-overview" aria-labelledby="about-title">
+        <div class="about-portrait" aria-label="Portræt af Nadiia Prokopenko">
+            <img class="about-ring" src="img/about-blue-ring.svg" alt="" aria-hidden="true">
+            <img class="about-photo" src="img/nadiia-portraet.png" alt="Portræt af Nadiia Prokopenko">
+        </div>
+        <div class="about-copy">
+            <h1 id="about-title">Om mig &amp; min arbejdsproces</h1>
+            <div class="about-description">
+                <p>Jeg arbejder ud fra tanken om, at godt digitalt design starter med en stærk struktur. Som multimediedesignstuderende kombinerer jeg analytisk UX-research med visuelt design og ren frontend-kode for at gøre komplekse løsninger enkle og intuitive for brugeren.</p>
+                <p>I mine projekter følger jeg en iterativ proces: Jeg tester idéer tidligt med prototyper og brugertests, opbygger konsistente designsystemer i Figma og omsætter dem til velfungerende websites i HTML, CSS og Bootstrap.</p>
+            </div>
+            <div class="about-actions">
+                <a class="about-action-secondary" href="projekter.html">Se projekter</a>
+                <a class="about-action-primary" href="#about-contact">Kontakt mig</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Kompetencer</h2>
+        <div class="skill-cards">
+            <article class="skill-card">
+                <span class="skill-marker" aria-hidden="true"></span>
+                <h3>UX &amp; Research</h3>
+                <p>Brugerforståelse og struktureret problemløsning med fokus på intuitive brugerrejser.</p>
+            </article>
+            <article class="skill-card">
+                <span class="skill-marker" aria-hidden="true"></span>
+                <h3>UI &amp; visuelt design</h3>
+                <p>Sammenhængende visuelle identiteter, designsystemer og responsive prototyper.</p>
+            </article>
+            <article class="skill-card">
+                <span class="skill-marker" aria-hidden="true"></span>
+                <h3>Frontend &amp; kode</h3>
+                <p>Fra design til fungerende, responsiv kode med fokus på semantik og en klar struktur.</p>
+            </article>
+        </div>
+        <ul class="skill-tags" aria-label="Værktøjer og metoder">
+            <li>Double Diamond</li>
+            <li>Brugerinterviews</li>
+            <li>Usability-test</li>
+            <li>Figma</li>
+            <li>Adobe CC</li>
+            <li>Style Guide</li>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Bootstrap</li>
+            <li>Informationsarkitektur</li>
+            <li>Wireframes &amp; Prototyper</li>
+            <li>Git &amp; GitHub</li>
+        </ul>
+    </section>
+
+    <section class="about-contact" id="about-contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Lad os tage en snak</h2>
+        <p>Er I på udkig efter en struktureret og engageret praktikant? I er altid velkomne til at række ud.</p>
+        <div class="contact-options">
+            <div class="contact-option">
+                <h3>Send en e-mail</h3>
+                <a href="mailto:din@email.dk">e-mail</a>
+            </div>
+            <div class="contact-option">
+                <h3>GitHub-projekter</h3>
+                <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <div class="contact-option">
+                <h3>LinkedIn-profil</h3>
+                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+</main>
 
 <!-- Footer med ikoner og kontaktlinks -->
 <footer>
@@ -55,7 +130,7 @@
                 <rect x="2" y="4" width="20" height="16" rx="2"/>
                 <path d="M22 6L12 13L2 6"/>
             </svg>
-            <span>E-mail</span>
+            <span>e-mail</span>
         </a>
         <!-- GitHub link med GitHub-ikon -->
         <a href="https://github.com" target="_blank" rel="noopener" class="footer-link">
