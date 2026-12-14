@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nadiia Prokopenko | Multimediedesigner Portfolio</title>
-    <!-- Indlæsning af Google Fonts: Plus Jakarta Sans til overskrifter og Inter til brødtekst -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <title>Case 1 · Redesign af DMJU | Nadiia Prokopenko</title>
+    <!-- Typografier fra Figma: Plus Jakarta Sans og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="case-page case-page-one">
 
 <!-- Topnavigation (Mobile First: Logo, sidetitel og burger-ikon) -->
 <header>
@@ -22,7 +22,7 @@
             <img src="img/LOGO.svg" alt="NP logo">
         </a>
         <!-- Aktuel sidetitel i midten på mobil -->
-        <span class="current-page-title">Forside</span>
+        <span class="current-page-title">Cases/Projekter</span>
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <!-- Burger-menu ikon med kantede parenteser og tre linjer -->
         <button class="burger-btn" id="burgerBtn" aria-label="Åbn menu" aria-expanded="false">
@@ -40,12 +40,79 @@
 
         <!-- Navigationslinks (skjult på mobil indtil klik, synlig på desktop) -->
         <ul class="nav-links" id="navLinks">
-            <li><a href="projekter.html">Cases / Projekter</a></li>
+            <li><a href="projekter.html" aria-current="page">Cases/Projekter</a></li>
             <li><a href="om-mig.html">Om mig / Kompetencer</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
     </nav>
 </header>
+
+<main class="case-layout">
+    <a class="case-back btn" href="projekter.html">← Tilbage til projekter</a>
+
+    <header class="case-intro">
+        <h1>Redesign af Dansk Model Jernbane Union (DMJU.dk)</h1>
+        <p>Et brugercentreret redesign af DMJU’s hjemmeside med fokus på at forenkle klubtilmelding for eksisterende medlemmer og samtidig gøre modeljernbaneudstillinger tilgængelige og indbydende for børnefamilier.</p>
+        <ul class="case-tags" aria-label="Projektets kompetencer">
+            <li>UX/UI Design</li>
+            <li>User Research</li>
+            <li>HTML/CSS/Bootstrap</li>
+        </ul>
+    </header>
+
+    <section class="case-showcase" aria-label="Projektvisning på computer og mobil">
+        <p class="case-showcase-label">Projektvisning</p>
+        <figure class="case-laptop">
+            <div class="case-laptop-screen">
+                <img src="img/dmju-case-desktop.png" alt="Redesignet DMJU-hjemmeside vist på en computerskærm">
+            </div>
+            <div class="case-laptop-base"><span aria-hidden="true"></span></div>
+        </figure>
+        <figure class="case-phone">
+            <span class="case-phone-speaker" aria-hidden="true"></span>
+            <img src="img/dmju-case-mobile.png" alt="Redesignet DMJU-hjemmeside vist på en mobiltelefon">
+        </figure>
+    </section>
+    <div class="case-accent-line" aria-hidden="true"></div>
+
+    <section class="case-facts" aria-label="Projektfakta">
+        <article class="case-fact-card">
+            <h2>Rolle</h2>
+            <p>UX Researcher, UI Designer &amp; Frontend-udvikler (gruppeprojekt på 1. semester). Målgruppeanalyse, kvalitative interviews og Double Diamond-struktur. Design (Figma) og responsiv kodning af to undersider, blandt andet udstillingssiden.</p>
+        </article>
+        <article class="case-fact-card">
+            <h2>Værktøjer</h2>
+            <p>Figma, FigJam, HTML5, CSS3, Bootstrap og GitHub.</p>
+        </article>
+        <article class="case-fact-card">
+            <h2>Målgruppe</h2>
+            <p>To primære målgrupper: eksisterende modeljernbaneklubber og entusiaster samt børnefamilier med børn fra 2 til 12 år.</p>
+        </article>
+    </section>
+
+    <section class="case-process" aria-labelledby="case-process-title">
+        <h2 id="case-process-title">Projektproces</h2>
+        <div class="case-process-grid">
+            <article class="case-process-card">
+                <h3><span>01</span>Problems &amp; Research</h3>
+                <p>Det nuværende DMJU.dk var præget af teknisk foreningsjargon og en besværlig klubtilmelding, hvor brugeren skulle downloade, udfylde og uploade dokumenter manuelt (identificeret via User Journey Map for personaen Lars). Samtidig gennemførte jeg kvalitative interviews med børnefamilier (n=3), som viste 100% interesse for udstillinger - blandt andet fordi børn elsker tegnefilm om tog - men manglede hurtig information om hvor, hvornår og pris.</p>
+            </article>
+            <article class="case-process-card">
+                <h3><span>02</span>Design &amp; Wireframes</h3>
+                <p>Med udgangspunkt i Double Diamond-modellen udarbejdede vi to komplementære personaer (Lars og Kathrine) samt wireframes og hi-fi-prototyper i Figma. Vi strukturerede informationsarkitekturen omkring en klar opdeling på udstillingssiden (“For besøgende” vs. “For klubber”), en overskuelig “Praktisk info”-boks øverst samt et mobile-first-layout til travle forældre.</p>
+            </article>
+            <article class="case-process-card">
+                <h3><span>03</span>Løsning &amp; Resultat</h3>
+                <p>Vi udviklede en responsiv webløsning kodet i semantisk HTML, CSS og Bootstrap. Den manuelle filtilmelding blev erstattet af en direkte online-webformular uden downloads, og udstillingssiden blev valideret gennem brugertests, hvor forældre kunne finde praktisk info og tilgængelighed på under 5 sekunder.</p>
+                <p class="case-live-link"><strong>Se den færdige løsning live:</strong><a href="https://eksamen.nadiiaprokopenko.dk/" target="_blank" rel="noopener">https://eksamen.nadiiaprokopenko.dk/</a></p>
+            </article>
+        </div>
+    </section>
+
+    <div class="case-next-wrap">
+        <a class="case-next btn" href="case-2.html">Næste projekt →</a>
+    </div>
+</main>
 
 <!-- Footer med ikoner og kontaktlinks -->
 <footer>
@@ -56,7 +123,7 @@
                 <rect x="2" y="4" width="20" height="16" rx="2"/>
                 <path d="M22 6L12 13L2 6"/>
             </svg>
-            <span>E-mail</span>
+            <span>e-mail</span>
         </a>
         <!-- GitHub link med GitHub-ikon -->
         <a href="https://github.com" target="_blank" rel="noopener" class="footer-link">
